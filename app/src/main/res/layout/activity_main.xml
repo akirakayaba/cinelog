@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nb_cream"
+    android:orientation="vertical">
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:background="@drawable/bg_card"
+        android:orientation="horizontal"
+        android:paddingStart="3dp"
+        android:paddingTop="3dp"
+        android:paddingEnd="9dp"
+        android:paddingBottom="9dp">
+
+        <TextView android:id="@+id/tab_watchlist" style="@style/BrutalTab" android:text="WATCHLIST" />
+        <TextView android:id="@+id/tab_trending" style="@style/BrutalTab" android:text="TRENDING" />
+        <TextView android:id="@+id/tab_browse" style="@style/BrutalTab" android:text="BROWSE" />
+        <TextView android:id="@+id/tab_latest" style="@style/BrutalTab" android:text="LATEST" />
+        <TextView android:id="@+id/tab_settings" style="@style/BrutalTab" android:text="SETTINGS" />
+    </LinearLayout>
+</LinearLayout>

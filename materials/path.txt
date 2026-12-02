@@ -1,0 +1,46 @@
+CineLog/
+├── gradle/
+│   └── libs.versions.toml            ← dependency versions
+├── local.properties                  ← your TMDB API key (don't commit)
+├── build.gradle.kts                  ← project-level
+├── settings.gradle.kts
+└── app/
+    ├── build.gradle.kts              ← viewBinding, Room, Retrofit, etc.
+    └── src/main/
+        ├── AndroidManifest.xml       ← INTERNET permission
+        ├── java/com/example/cinelog/
+        │   │
+        │   ├── CineLogApp.kt         ← optional Application class (creates DB/repo once)
+        │   │
+        │   ├── data/
+        │   │   ├── local/            ← Room (watchlist)
+        │   │   │   ├── Movie.kt          (Entity)
+        │   │   │   ├── MovieDao.kt       (DAO)
+        │   │   │   └── MovieDatabase.kt  (Database)
+        │   │   │
+        │   │   ├── remote/           ← TMDB (catalog)
+        │   │   │   ├── TmdbApi.kt        (Retrofit interface)
+        │   │   │   ├── RetrofitClient.kt (Retrofit singleton)
+        │   │   │   ├── MovieDto.kt       (API response classes)
+        │   │   │   └── MovieResponse.kt
+        │   │   │
+        │   │   └── MovieRepository.kt    (Repository)
+        │   │
+        │   └── ui/
+        │       ├── MainActivity.kt       (View)
+        │       ├── MovieViewModel.kt     (ViewModel)
+        │       ├── MovieViewModelFactory.kt  (needed since the ViewModel takes the repository)
+        │       ├── MovieAdapter.kt       (RecyclerView ListAdapter)
+        │       └── (optional) SearchActivity.kt, DetailActivity.kt
+        │
+        └── res/
+            ├── layout/
+            │   ├── activity_main.xml     ← watchlist screen (RecyclerView + add button)
+            │   ├── item_movie.xml        ← one row in the list
+            │   └── (optional) activity_search.xml, dialog_edit_movie.xml
+            ├── menu/                     ← optional options menu
+            ├── values/
+            │   ├── strings.xml
+            │   ├── colors.xml
+            │   └── themes.xml
+            └── drawable/                 ← icons, placeholder poster

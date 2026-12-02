@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:background="@drawable/bg_button_yellow"
+        android:fontFamily="monospace"
+        android:paddingStart="14dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="14dp"
+        android:text="SETTINGS"
+        android:textColor="@color/nb_ink"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:background="@drawable/bg_card"
+        android:fontFamily="monospace"
+        android:paddingStart="14dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="20dp"
+        android:text="ABOUT\n\nThis product uses the TMDB API but is not endorsed or certified by TMDB."
+        android:textColor="@color/nb_ink"
+        android:textSize="14sp" />
+</LinearLayout>

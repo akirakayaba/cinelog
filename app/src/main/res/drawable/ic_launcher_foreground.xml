@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- hard offset shadow -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M34,48h48v34h-48z" />
+
+    <!-- slate body -->
+    <path
+        android:fillColor="#6EE7F2"
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:pathData="M30,44h48v34h-48z" />
+
+    <!-- heart -->
+    <group
+        android:translateX="44.4"
+        android:translateY="51.4"
+        android:scaleX="0.8"
+        android:scaleY="0.8">
+        <path
+            android:fillColor="#FFDE59"
+            android:strokeColor="#000000"
+            android:strokeWidth="2.5"
+            android:strokeLineJoin="round"
+            android:pathData="M12,21.35l-1.45,-1.32C5.4,15.36 2,12.28 2,8.5 2,5.42 4.42,3 7.5,3c1.74,0 3.41,0.81 4.5,2.09C13.09,3.81 14.76,3 16.5,3 19.58,3 22,5.42 22,8.5c0,3.78 -3.4,6.86 -8.55,11.54L12,21.35z" />
+    </group>
+
+    <!-- open clapper bar -->
+    <group
+        android:pivotX="30"
+        android:pivotY="44"
+        android:rotation="-12">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M30,33h48v11h-48z" />
+        <path
+            android:fillColor="#000000"
+            android:pathData="M36,33L42,33L36,44L30,44Z M48,33L54,33L48,44L42,44Z M60,33L66,33L60,44L54,44Z M72,33L78,33L72,44L66,44Z" />
+        <path
+            android:strokeColor="#000000"
+            android:strokeWidth="3"
+            android:pathData="M30,33h48v11h-48z" />
+    </group>
+</vector>

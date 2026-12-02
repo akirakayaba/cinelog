@@ -1,0 +1,17 @@
+<resources>
+    <style name="Theme.CineLog" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/nb_cream</item>
+    </style>
+
+    <style name="BrutalTab">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColor">@color/nb_ink</item>
+    </style>
+</resources>
